@@ -1,0 +1,44 @@
+.analytics-tabs {
+  display: flex;
+  gap: 8px;
+  background: var(--dark-card);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  padding: 6px;
+  width: fit-content;
+}
+
+.tab-btn {
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--muted);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.tab-btn:hover { color: var(--white); }
+
+.tab-btn.active {
+  background: linear-gradient(135deg, var(--leaf), var(--mint));
+  color: var(--forest);
+}
+
+.analytics-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.kpi-card {
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .analytics-kpis { grid-template-columns: repeat(2, 1fr); }
+}

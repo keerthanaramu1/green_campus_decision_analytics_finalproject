@@ -1,0 +1,23 @@
+.data-page { display: flex; flex-direction: column; gap: 24px; }
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.form-card { animation: fadeSlideUp 0.3s ease; }
+
+.chart-title {
+  font-size: 14px;
+  color: var(--muted);
+  font-family: var(--font-display);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 16px;
+}
+
+.table-wrap { overflow-x: auto; }
